@@ -1,0 +1,3 @@
+# Proyek ini hanya menggunakan modul bawaan Python (abc).
+# Tidak ada dependensi eksternal yang perlu di-install.
+# Membutuhkan Python 3.8 atau lebih baru.
